@@ -1,0 +1,17 @@
+COMO GERAR O APK DO BOLSO (leva uns 5 minutos, sem instalar nada)
+
+1. Crie uma conta gratuita em github.com e um repositorio novo (pode ser privado). Nome: bolso
+2. Envie TODOS os arquivos desta pasta para o repositorio, mantendo a estrutura:
+   - www/index.html
+   - package.json
+   - capacitor.config.json
+   - .github/workflows/apk.yml
+   (No site: Add file > Upload files. Se o upload nao aceitar a pasta oculta .github,
+   use Add file > Create new file, digite o nome  .github/workflows/apk.yml  e cole o conteudo.)
+3. Abra a aba "Actions" do repositorio. O trabalho "Gerar APK" comeca sozinho.
+   Se nao comecar, clique em "Gerar APK" > "Run workflow".
+4. Quando ficar verde (check), abra a execucao e, em "Artifacts", baixe "bolso-apk".
+   Dentro do zip esta o app-debug.apk.
+5. Passe o APK para o celular, abra e permita "instalar de fontes desconhecidas" quando o Android pedir.
+
+Para atualizar o app: troque o www/index.html no repositorio e o APK novo sera gerado.
